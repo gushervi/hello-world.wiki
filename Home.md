@@ -1,1 +1,1 @@
-Home 2
+#BlueCloud Home Wiki
